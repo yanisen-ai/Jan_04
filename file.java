@@ -14,6 +14,16 @@ git add
 git branch
 git log --oneline
 git commit -m "This is my first commit"
-git status
+
+
 git log --oneline 
 git branch
+added 10 lines
+git branch
+git status
+cat file.java
+git log --oneline
+git branch
+git checkout dev ---- switch to dev
+git status
+cat file.java
